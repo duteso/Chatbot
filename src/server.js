@@ -1,29 +1,45 @@
 import express from "express";
-import session from "express-session";
-import configViewEngine from "./config/viewEngine.js";
-import initWebRoute from "./route/web.js";
 import dotenv from "dotenv";
+import cors from "cors";
+import bodyParser from "body-parser";
+import fs from "fs";
+import path from "path";
+import { fileURLToPath } from 'url';
+
+import initWebRoute from "./routes/web.js";
 
 dotenv.config();
 
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
 const app = express();
-const PORT = process.env.PORT;
-app.use(express.static("src/public"));
-app.use(session({
-    secret: "15112006",
-    resave: false,
-    saveUninitialized: false,
-    cookie: { maxAge: 1000 * 60 * 60 * 24 }
-}));
+const port = 2000;
 
-app.use(express.json());
-app.use(express.urlencoded({ extended: true }));
+app.use(cors());
+app.use(bodyParser.json());
+app.use(bodyParser.urlencoded({ extended: true }));
 
+app.set("view engine", "ejs");
+app.use(express.static(path.join(__dirname, '/public')));
+app.set("views", path.join(__dirname, '/views'));
 
+try {
+    const promptPath = process.env.GEMINI_PROMPT_PATH || "prompt.md";
+    const absolutePath = path.resolve(__dirname, promptPath);
 
-configViewEngine(app);
+    const systemInstruction = fs.readFileSync(absolutePath, "utf-8");
+
+    app.locals.systemPrompt = systemInstruction;
+
+} catch (error) {
+    console.error("Lỗi đọc file Prompt:", error.message);
+    app.locals.systemPrompt = "Bạn là trợ lý ảo AI hữu ích.";
+}
+
 initWebRoute(app);
 
-app.listen(PORT, () => {
-    console.log(`Server đang chạy tại: http://localhost:${PORT}`);
-})
+app.listen(port, () => {
+    console.log(`Server đang chạy tại http://localhost:${port}`);
+});

@@ -4,64 +4,203 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quản lý tài chính Egghead</title>
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="/css/styles.css">
+    <title>Trường THPT Giáp Hải - Trang chủ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="/css/style.css">
 </head>
 
 <body>
-    <div class="container-fluid vh-100">
-        <div class="row h-100">
 
-            <!-- Cột trái -->
-            <div
-                class="col-md-5 d-flex flex-column justify-content-start align-items-center left-panel text-center pt-7">
-                <img src="img/552783237_1095201732776549_4395309577322638889_n.png" alt="Logo" class="logo mb-1">
-                <h2>QUẢN LÝ TÀI CHÍNH</h2>
-                <h3>EGGHEAD</h3>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#"><img src="/img/logo.png" alt="Logo" class="me-2"
+                    style="height: 40px;">THPT GIÁP HẢI</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Giới thiệu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Thông báo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Hoạt động</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Tin tức</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Liên hệ</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold" style="color: Blue; -webkit-text-stroke: 2px white;">
+                Sở Giáo dục và Đào tạo tỉnh Bắc Ninh
+            </h1>
+            <h1 class="display-4 fw-bold" style="color:red; -webkit-text-stroke: 2px white;">Trường THPT Giáp Hải</h1>
+            <p class="lead mb-4 fst-italic">
+                "Không có việc gì khó chỉ sợ tiền không nhiều<br>
+                Đào núi và lấp biển không làm được thì thuê" <br>
+                <span class="d-block fs-6" style="margin-left: 350px;">Danh ngôn</span>
+            </p>
+            <a href="#" class="btn btn-warning btn-lg fw-bold px-4">Tìm hiểu thêm</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-8">
+                <h3 class="border-bottom pb-2 mb-4 text-primary"><i class="fas fa-newspaper me-2"></i>Tin tức & Sự kiện
+                </h3>
+                <div class="card school-card mb-3">
+                    <div class="row g-0">
+                        <div class="col-md-4">
+                            <img src="/img/calendar.jpg" class="img-fluid rounded-start img-square" alt="Lịch thi">
+                        </div>
+                        <div class="col-md-8">
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold">Thông báo Lịch thi Tốt nghiệp THPT 2025</h5>
+                                <p class="card-text text-muted">Cập nhật lịch thi chính thức và các quy định mới nhất từ
+                                    Bộ GD&ĐT...</p>
+                                <a href="#" class="btn btn-sm btn-outline-primary">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card school-card mb-3">
+                    <div class="row g-0">
+                        <div class="col-md-4">
+                            <img src="/img/yeu.jpg" class="img-fluid rounded-start img-square" alt="Tình yêu học trò">
+                        </div>
+                        <div class="col-md-8">
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold">Tình yêu tuổi học trò tại THPT Giáp Hải</h5>
+                                <p class="card-text text-muted">...</p>
+                                <a href="#" class="btn btn-sm btn-outline-primary">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
 
-            <!-- Cột phải -->
-            <div class="col-md-7 d-flex justify-content-center align-items-center right-panel">
-                <div class="login-box w-75">
-                    <div class="text-center mb-4">
-                        <img src="img/552866343_655892260579123_8186554229236802390_n.png" alt="Piggy Bank"
-                            class="piggy-logo">
-                    </div>
-                    <form action="/" method="POST">
-                        <div class="form-group">
-                            <input type="text" name="username" class="form-control input-custom" placeholder=" "
-                                required>
-                            <label for="username">Tên đăng nhập</label>
-                        </div>
-                        <div class="form-group">
-                            <input type="password" name="password" class="form-control input-custom" placeholder=" "
-                                required>
-                            <label for="password">Mật khẩu</label>
-                        </div>
-                        <div class="d-flex justify-content-between align-items-center mb-3 small">
-                            <div class="form-check">
-                                <input class="form-check-input" type="checkbox" id="remember">
-                                <label class="form-check-label" for="remember">Ghi nhớ đăng nhập</label>
-                            </div>
-                            <a href="/enter">Quên mật khẩu?</a>
-                        </div>
-                        <button type="submit" class="btn w-100 login-btn">Đăng nhập</button>
-                        <div class="text-center mt-3 small">
-                            Chưa có tài khoản? <a href="/signup">Đăng ký</a>
-                        </div>
-                    </form>
+            <div class="col-md-4">
+                <div class="p-4 bg-white rounded shadow-sm">
+                    <h4 class="mb-3 text-danger fw-bold">Thông báo</h4>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item"><i class="fas fa-angle-right me-2 text-warning"></i>Kế hoạch thi thử
+                            Đợt 1</li>
+                        <li class="list-group-item"><i class="fas fa-angle-right me-2 text-warning"></i>Danh sách lớp 10
+                            năm học mới</li>
+                        <li class="list-group-item"><i class="fas fa-angle-right me-2 text-warning"></i>Thời khóa biểu
+                            áp dụng từ tuần 15</li>
+                        <li class="list-group-item"><i class="fas fa-angle-right me-2 text-warning"></i>Quy định về đồng
+                            phục học sinh</li>
+                    </ul>
                 </div>
             </div>
         </div>
     </div>
-    <script src="js/common.js"></script>
+
+    <div id="chat-widget-btn" onclick="toggleChat()">
+        <i class="fas fa-robot"></i>
+    </div>
+
+    <div id="chat-window">
+        <div class="chat-header">
+            <span><i class="fas fa-graduation-cap me-2"></i>Tư vấn tuyển sinh AI</span>
+            <button type="button" class="btn-close btn-close-white" onclick="toggleChat()"></button>
+        </div>
+        <div class="chat-body" id="chat-messages">
+            <div class="message bot">
+                Xin chào! Tôi là Trợ lý ảo AI của trường THPT Giáp Hải. Tôi có thể giúp gì cho bạn về tuyển sinh, quy
+                định hay học phí?
+            </div>
+        </div>
+        <p class="typing-indicator" id="typing">AI đang trả lời...</p>
+        <div class="chat-footer">
+            <input type="text" id="user-input" class="form-control me-2" placeholder="Nhập câu hỏi..."
+                onkeypress="handleKeyPress(event)">
+            <button class="btn btn-primary" onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <footer class="footer text-center">
+        <div id="module2" class="ModuleWrapper">
+            <p>Trang thông tin điện tử Trường THPT Giáp Hải</p>
+            <p>Địa chỉ: Đường Lư Giang - Phường Đa Mai -&nbsp;tỉnh Bắc Ninh</p>
+            <p>Mail: thptgiaphai@bacgiang.edu.vn</p>
+            <p>Điện thoại liên hệ: 0204.355.1299</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const chatWindow = document.getElementById('chat-window');
+        const chatMessages = document.getElementById('chat-messages');
+        const userInput = document.getElementById('user-input');
+        const typingIndicator = document.getElementById('typing');
+
+        function toggleChat() {
+            if (chatWindow.style.display === 'none' || chatWindow.style.display === '') {
+                chatWindow.style.display = 'flex';
+                userInput.focus();
+            } else {
+                chatWindow.style.display = 'none';
+            }
+        }
+
+        function handleKeyPress(event) {
+            if (event.key === 'Enter') sendMessage();
+        }
+
+        async function sendMessage() {
+            const question = userInput.value.trim();
+            if (!question) return;
+
+            // 1. Hiển thị tin nhắn người dùng
+            appendMessage(question, 'user');
+            userInput.value = '';
+
+            // 2. Hiển thị trạng thái đang nhập
+            typingIndicator.style.display = 'block';
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+
+            try {
+                // 3. Gửi API về Server Node.js
+                const response = await fetch('/chat', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ question: question })
+                });
+
+                const data = await response.json();
+
+                // 4. Hiển thị tin nhắn Bot
+                typingIndicator.style.display = 'none';
+                if (data.answer) {
+                    const formattedAnswer = data.answer.replace(/\n/g, '<br>').replace(/\*\*(.*?)\*\*/g, '<b>$1</b>');
+                    appendMessage(formattedAnswer, 'bot');
+                } else {
+                    appendMessage("Xin lỗi, hệ thống đang gặp sự cố.", 'bot');
+                }
+
+            } catch (error) {
+                typingIndicator.style.display = 'none';
+                appendMessage("Mất kết nối server. Vui lòng thử lại sau.", 'bot');
+                console.error(error);
+            }
+        }
+
+        function appendMessage(text, sender) {
+            const msgDiv = document.createElement('div');
+            msgDiv.classList.add('message', sender);
+            msgDiv.innerHTML = text;
+            chatMessages.appendChild(msgDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+    </script>
 </body>
 
 </html>
